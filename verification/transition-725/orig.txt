@@ -1,0 +1,30 @@
+FAIL Transition: hide at 100 [["BeforeEnter",0],["Enter",16],["BeforeLeave",100],["Leave",116],["AfterLeave",332]] Expected values to be strictly equal:
+FAIL Transition: hide at 260 [["BeforeEnter",0],["Enter",16],["BeforeLeave",260],["Leave",276],["AfterLeave",332]] Expected values to be strictly equal:
+FAIL Transition: hide at 299 [["BeforeEnter",0],["Enter",16],["BeforeLeave",299],["Leave",315],["AfterLeave",332]] Expected values to be strictly equal:
+FAIL Transition: hide at 300 [["BeforeEnter",0],["Enter",16],["BeforeLeave",300],["Leave",316],["AfterLeave",332],["AfterLeave",832]] Expected values to be strictly deep-equal:
+FAIL Transition: hide at 301 [["BeforeEnter",0],["Enter",16],["BeforeLeave",301],["Leave",317],["AfterLeave",332],["AfterLeave",833]] Expected values to be strictly deep-equal:
+FAIL Transition: hide at 305 [["BeforeEnter",0],["Enter",16],["BeforeLeave",305],["Leave",321],["AfterLeave",332],["AfterLeave",837]] Expected values to be strictly deep-equal:
+FAIL Transition: hide at 317 [["BeforeEnter",0],["Enter",16],["BeforeLeave",317],["AfterLeave",332],["Leave",333],["AfterLeave",849]] Expected values to be strictly deep-equal:
+FAIL Transition: hide at 331 [["BeforeEnter",0],["Enter",16],["BeforeLeave",331],["AfterLeave",332],["Leave",347],["AfterLeave",863]] Expected values to be strictly deep-equal:
+PASS Transition: hide at 332 [["AfterEnter",332],["AfterLeave",864]]
+PASS Transition: hide at 400 [["AfterEnter",332],["AfterLeave",932]]
+PASS Initially hidden []
+FAIL Hide before first frame [["BeforeEnter",0],["Enter",16],["AfterEnter",332]] Expected values to be strictly equal:
+FAIL Show hide show before any frame [["BeforeEnter",0],["BeforeEnter",7],["Enter",16],["Enter",23],["AfterEnter",332]] Expected values to be strictly deep-equal:
+FAIL Interrupted leave [["BeforeEnter",0],["Enter",16],["AfterEnter",332],["BeforeLeave",400],["Leave",416],["BeforeEnter",700],["Enter",716],["AfterEnter",932]] Expected values to be strictly equal:
+FAIL Repeated enter before leave frame [["BeforeEnter",0],["Enter",16],["AfterEnter",332],["BeforeLeave",400],["Leave",416],["AfterLeave",932]] Expected values to be strictly equal:
+PASS New render with equal show does not restart [["AfterEnter",332],["AfterLeave",933]]
+PASS Native end and fallback timer complete only once [["AfterEnter",67],["AfterLeave",460]]
+FAIL Outgoing end before next animation is armed [["BeforeEnter",0],["Enter",16],["BeforeLeave",180],["Leave",196],["AfterLeave",200],["AfterLeave",332]] Expected values to be strictly equal:
+FAIL Unmount at 0 [["BeforeEnter",0],["Enter",16],["AfterEnter",332]] Expected values to be strictly equal:
+FAIL Unmount at 5 [["BeforeEnter",0],["Enter",16],["AfterEnter",332]] Expected values to be strictly equal:
+FAIL Unmount at 18 [["BeforeEnter",0],["Enter",16],["AfterEnter",332]] Expected values to be strictly equal:
+FAIL Unmount at 39 [["BeforeEnter",0],["Enter",16],["AfterEnter",332]] Expected values to be strictly equal:
+FAIL Unmount at 405 [["BeforeEnter",0],["Enter",16],["AfterEnter",332],["BeforeLeave",400],["Leave",416],["AfterLeave",932]] Expected values to be strictly equal:
+FAIL Unmount at 490 [["BeforeEnter",0],["Enter",16],["AfterEnter",332],["BeforeLeave",400],["Leave",416],["AfterLeave",932]] Expected values to be strictly equal:
+PASS Duration 0 [["AfterEnter",32],["AfterLeave",432]]
+PASS Duration "0" [["AfterEnter",32],["AfterLeave",432]]
+PASS Duration 50 [["AfterEnter",82],["AfterLeave",482]]
+PASS Duration "50" [["AfterEnter",82],["AfterLeave",482]]
+PASS Duration {"enter":"20","leave":"90"} [["AfterEnter",52],["AfterLeave",522]]
+Tests: 10 passed, 19 failed

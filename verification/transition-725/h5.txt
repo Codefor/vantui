@@ -1,0 +1,10 @@
+orig early {"tag":"taro-view-core","hydrated":true,"display":"block","events":[["BeforeEnter",1],["Enter",17],["BeforeLeave",183],["Leave",201],["AfterLeave",334]],"rect":52}
+orig quick {"tag":"taro-view-core","hydrated":true,"display":"block","events":[["BeforeEnter",0],["Enter",1],["BeforeLeave",292],["Leave",301],["AfterLeave",318]],"rect":52}
+orig same {"tag":"taro-view-core","hydrated":true,"display":"none","events":[["BeforeEnter",1],["Enter",1],["BeforeLeave",303],["Leave",312],["AfterLeave",312],["AfterLeave",829]],"rect":0}
+orig ordinary {"tag":"taro-view-core","hydrated":true,"display":"none","events":[["BeforeEnter",0],["Enter",1],["AfterEnter",307],["BeforeLeave",454],["Leave",454],["AfterLeave",957]],"rect":0}
+orig rapid {"tag":"taro-view-core","hydrated":true,"display":"block","events":[["BeforeEnter",1],["Enter",1],["BeforeLeave",122],["Leave",134],["BeforeEnter",302],["Enter",318],["AfterEnter",319],["AfterEnter",636]],"rect":52}
+modified early {"tag":"taro-view-core","hydrated":true,"display":"none","events":[["BeforeEnter",1],["Enter",13],["BeforeLeave",181],["Leave",198],["AfterLeave",717]],"rect":0}
+modified quick {"tag":"taro-view-core","hydrated":true,"display":"none","events":[["BeforeEnter",1],["Enter",10],["BeforeLeave",293],["Leave",310],["AfterLeave",827]],"rect":0}
+modified same {"tag":"taro-view-core","hydrated":true,"display":"none","events":[["BeforeEnter",1],["Enter",1],["BeforeLeave",304],["Leave",320],["AfterLeave",837]],"rect":0}
+modified ordinary {"tag":"taro-view-core","hydrated":true,"display":"none","events":[["BeforeEnter",0],["Enter",1],["AfterEnter",314],["BeforeLeave",453],["Leave",453],["AfterLeave",962]],"rect":0}
+modified rapid {"tag":"taro-view-core","hydrated":true,"display":"block","events":[["BeforeEnter",0],["Enter",1],["BeforeLeave",123],["Leave",124],["BeforeEnter",303],["Enter",308],["AfterEnter",625]],"rect":52}
